@@ -1,4 +1,4 @@
-Helix Editor
+# Helix Editor
 
 | Shortcut  | Description  |
 |-----------|--------------|
