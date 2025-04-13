@@ -1,4 +1,11 @@
 
+## Security key manufacturers
+
+The follow list has key compatibles with OpenPGP:
+
+- [token2](https://www.token2.eu)
+- [yubico](https://www.yubico.com)
+
 ## Import certificates
 
 ```bash
