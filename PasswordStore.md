@@ -1,4 +1,3 @@
-# Password store
 
 ```bash
 export GPG_TTY=$(tty)
