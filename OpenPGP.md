@@ -6,7 +6,7 @@ The follow list has key compatibles with OpenPGP:
 - [token2](https://www.token2.eu)
 - [yubico](https://www.yubico.com)
 
-## Import certificates
+## Import certificates from files
 
 ```bash
 gpg --import myprivatekeys.asc
@@ -14,6 +14,14 @@ gpg --import mypubkeys.asc
 gpg --list-secret-keys
 gpg --list-keys
 gpg --import-ownertrust otrust.txt
+```
+
+## Import certificates from card
+
+```bash
+gpg --card-edit
+fetch
+quit
 ```
 
 ## Paper storage and recovery
